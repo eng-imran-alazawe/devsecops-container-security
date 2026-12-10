@@ -1,0 +1,54 @@
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+*token*
+*Token*
+*password*
+*credentials*
+secrets/
+.ssh/
+
+# Kubernetes credentials
+.kube/
+kubeconfig
+kubeconfig.yaml
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.swp
+*.log
+~$*
+
+# Compressed archives
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# Python generated files
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node.js dependencies
+node_modules/
